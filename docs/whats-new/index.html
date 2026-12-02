@@ -4,16 +4,16 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>What's new in Kube Console · Release notes</title>
-  <meta name="description" content="What's new in Kube Console, the Kubernetes desktop app for Mac, Windows and Linux: every release explained with screenshots. Latest: 0.6.4, Finds your cloud CLIs wherever your terminal does." />
+  <meta name="description" content="What's new in Kube Console, the Kubernetes desktop app for Mac, Windows and Linux: every release explained with screenshots. Latest: 0.7.0, Browse your Cloud SQL databases." />
   <link rel="canonical" href="https://sibinms.github.io/kube-console-site/whats-new/" />
   <meta name="theme-color" content="#3b6ff5" />
   <link rel="icon" type="image/png" href="../icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Kube Console" />
-  <meta property="og:title" content="What's new in Kube Console 0.6.4" />
-  <meta property="og:description" content="Finds your cloud CLIs wherever your terminal does. If Kube Console said the Google Cloud, AWS or Azure CLI wasn't installed although it works in your terminal, it now finds it." />
+  <meta property="og:title" content="What's new in Kube Console 0.7.0" />
+  <meta property="og:description" content="Browse your Cloud SQL databases. Open the PostgreSQL and MySQL databases in your Google Cloud project, look through tables, filter and sort rows, and run SELECT queries. You sign in with your own Google account, and nothing can be changed." />
   <meta property="og:url" content="https://sibinms.github.io/kube-console-site/whats-new/" />
-  <meta property="og:image" content="https://sibinms.github.io/kube-console-site/screenshots/og-poster.png" />
+  <meta property="og:image" content="https://sibinms.github.io/kube-console-site/whats-new/0.7.0/databases-light.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <!-- Built by scripts/whats-new.js in the app repository; edit release-notes/, not this file. -->
   <style>
@@ -151,7 +151,7 @@
       <div class="wrap">
         <div class="kicker">Release notes</div>
         <h1>What's new in <span class="grad">Kube Console</span></h1>
-        <p class="lead">Every release, explained with pictures. The latest is <a href="#v0.6.4">0.6.4</a>, out 26 November 2026.</p>
+        <p class="lead">Every release, explained with pictures. The latest is <a href="#v0.7.0">0.7.0</a>, out 2 December 2026.</p>
         <div class="auto"><b>Automatic</b> On Mac, Kube Console updates itself. On Windows and Linux it tells you when a new version is out.</div>
       </div>
     </header>
@@ -160,7 +160,8 @@
       <aside class="toc" aria-label="Versions">
         <h4>Versions</h4>
         <ol>
-          <li><a href="#v0.6.4" class="on">0.6.4<small>26 November 2026</small></a></li>
+          <li><a href="#v0.7.0" class="on">0.7.0<small>2 December 2026</small></a></li>
+          <li><a href="#v0.6.4">0.6.4<small>26 November 2026</small></a></li>
           <li><a href="#v0.6.3">0.6.3<small>24 November 2026</small></a></li>
           <li><a href="#v0.6.2">0.6.2<small>23 November 2026</small></a></li>
           <li><a href="#v0.6.1">0.6.1<small>23 November 2026</small></a></li>
@@ -174,11 +175,58 @@
         </ol>
       </aside>
       <div>
+      <article class="release" id="v0.7.0">
+        <header>
+          <div class="meta">
+            <span class="ver">0.7.0</span>
+            <span class="latest">Latest</span>
+            <time datetime="2026-12-02">2 December 2026</time>
+            <a class="permalink" href="#v0.7.0" title="Link to 0.7.0" aria-label="Link to version 0.7.0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></a>
+          </div>
+          <h2>Browse your Cloud SQL databases</h2>
+          <p class="summary">Open the PostgreSQL and MySQL databases in your Google Cloud project, look through tables, filter and sort rows, and run SELECT queries. You sign in with your own Google account, and nothing can be changed.</p>
+        </header>
+        <div class="hl">
+          <figure class="shot">
+            <div class="chrome"><i></i><i></i><i></i><span>Kube Console 0.7.0</span></div>
+            <picture>
+              <source srcset="0.7.0/databases-dark.png" media="(prefers-color-scheme: dark)" />
+              <img src="0.7.0/databases-light.png" alt="The Databases view with instances and tables on the left, a table of orders, and one row open on the right" fetchpriority="high" />
+            </picture>
+          </figure>
+          <div class="hl-text">
+            <span class="tag">New</span>
+            <h3>Databases, next to your clusters</h3>
+            <p>Click Databases in the top bar to see the Cloud SQL instances in the project. Open one, pick a database and a table, and page through its rows. Click a column to sort, add filters, and click a row to see every field in full, with JSON laid out. Copy a field, a row as JSON, or the page as CSV.</p>
+          </div>
+        </div>
+        <div class="hl compact">
+          <figure class="shot">
+            <div class="chrome"><i></i><i></i><i></i><span>Kube Console 0.7.0</span></div>
+            <picture>
+              <source srcset="0.7.0/databases-sql-dark.png" media="(prefers-color-scheme: dark)" />
+              <img src="0.7.0/databases-sql-light.png" alt="A SELECT query and its results in the SQL tab" loading="lazy" />
+            </picture>
+          </figure>
+          <div class="hl-text">
+            <span class="tag">New</span>
+            <h3>SQL, read-only</h3>
+            <p>The SQL tab runs your own SELECT, WITH, EXPLAIN or SHOW query and shows up to 500 rows. Every query runs in a read-only transaction that's rolled back, with a 30-second limit, and anything that would write, lock rows or end other sessions is refused before it's sent. You sign in with your Google account through Cloud SQL IAM, so you only see what your own database user may see.</p>
+          </div>
+        </div>
+        <div class="lists">
+          <div class="list">
+            <h4><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg>Improvements</h4>
+            <ul><li>Works with PostgreSQL and MySQL on Cloud SQL. If your account can't sign in, or an instance only has a private address, the app says what's missing.</li></ul>
+          </div>
+        </div>
+      </article>
+
       <article class="release quiet" id="v0.6.4">
         <header>
           <div class="meta">
             <span class="ver">0.6.4</span>
-            <span class="latest">Latest</span>
+            
             <time datetime="2026-11-26">26 November 2026</time>
             <a class="permalink" href="#v0.6.4" title="Link to 0.6.4" aria-label="Link to version 0.6.4"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></a>
           </div>
@@ -616,7 +664,7 @@
     </div>
 
     <section class="cta" id="download">
-      <h2>Get Kube Console 0.6.4</h2>
+      <h2>Get Kube Console 0.7.0</h2>
       <p>Free for Mac (Apple silicon), Windows and Linux.</p>
       <style>
   .dl-ico { flex: none; }
